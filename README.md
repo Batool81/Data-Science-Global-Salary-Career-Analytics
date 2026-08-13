@@ -19,20 +19,30 @@ The dashboard provides a holistic view of global compensation structures in data
 
 ## Key Analytics & Insights Summary
 
-From analyzing **607 compensation records** across global markets:
+Analysis of **607 compensation records** across global markets reveals key trends in baseline pay, career progression, workplace flexibility, and geographic distribution:
 
-* Overall Average Salary: $112,298 USD  (Median: **$101,570 USD**)
-* Career Growth Progression:
+Overall Baseline Compensation:
+  * Average Salary: $112,298 USD
+  * Median Salary: $101,570 USD
+
+ Career Growth & Experience Progression:
   * Entry-Level (EN): $61,643 USD average
-  * Mid-Level (MI): $87,996 USD average
-  * Senior-Level (SE): $138,617 USD average
-  * Executive-Level (EX): $199,392 USD average
-* Company Size Trends:
-  * Medium-sized companies (**M**) offer competitive median salaries (~$113.2K), slightly exceeding large enterprises (**L**, ~$100K).
-* Remote Work Shifts:
-  * 62.8% of surveyed positions are 100% remote.
+  * Mid-Level (MI): $87,996 USD average (~42.8% increase over Entry)
+  * Senior-Level (SE): $138,617 USD average (~57.5% increase over Mid)
+  * Executive-Level (EX): $199,392 USD average (~43.8% increase over Senior)
 
----
+* Company Scale & Market Preference:
+  * Medium-Sized Firms (M): Employ over half of the global talent pool (**53.7%**) and lead compensation with a median salary of **~$113.2K USD**, slightly outstripping Large enterprises (**L**, ~$100K USD).
+
+* Workplace Flexibility & Remote Shifts:
+  * 62.8% of all surveyed positions operate in a **100% remote** model.
+
+ Geographic Concentration:
+  * US Dominance: 54.7% (332/607) of professionals reside in the United States, positioning North America as the primary benchmark for global data science compensation.
+
+  Employment Structure:
+  * Full-Time Preference: **96.9%** of roles are standard full-time arrangements. However, specialized Executive-level Contract (**CT**) positions record the highest single pay spikes, averaging **~$416,000 USD**.
+
 
 ## Dashboard Architecture & Visual Components
 
